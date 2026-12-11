@@ -167,6 +167,19 @@ th, td {
   top: 4px;
 }
 
+.sponsors {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 10px 0 20px 0;
+}
+
+.sponsors img {
+  height: 50px;
+  width: auto;
+}
+
 footer {
   width: 1000px;
   height: 29px;
